@@ -1,0 +1,59 @@
+{
+  "business_name": "Imran Perfumes",
+  "category_label": "Perfume shop in Fort Kochi",
+  "tagline": "Fragrances for every taste on Princess Street",
+  "about": "Imran Perfumes is a perfume shop on Princess Street, Fort Kochi. Browse English, Indian and Arabic scents, open every day.",
+  "services": [
+    {
+      "name": "English fragrances",
+      "description": "Perfumes in Western styles."
+    },
+    {
+      "name": "Indian fragrances",
+      "description": "Traditional and contemporary Indian scents."
+    },
+    {
+      "name": "Arabic fragrances",
+      "description": "Rich Arabic-style perfumes."
+    },
+    {
+      "name": "Gift selections",
+      "description": "Ask us to help you choose a gift."
+    },
+    {
+      "name": "Delivery enquiries",
+      "description": "Call or WhatsApp to ask about delivery."
+    }
+  ],
+  "highlights": [
+    "Open 7 days",
+    "Open until 11 pm",
+    "Princess Street, Fort Kochi",
+    "Perfume-only shop"
+  ],
+  "faq": [
+    {
+      "q": "What are your timings?",
+      "a": "Open Monday to Sunday, 9:30 am to 11:00 pm."
+    },
+    {
+      "q": "Can I order by WhatsApp?",
+      "a": "Message us on WhatsApp to ask about a fragrance. Call or WhatsApp us to confirm."
+    },
+    {
+      "q": "Where are you?",
+      "a": "1/357, Princess Street, Fort Kochi, 682001."
+    }
+  ],
+  "hours": "Mon-Sun 9:30 am - 11:00 pm",
+  "address": "1/357, Princess Street, Fort Kochi, 682001",
+  "phone": "+91-7902686378",
+  "whatsapp": "917902686378",
+  "lat": 9.9666435,
+  "lon": 76.2426663,
+  "theme": {
+    "primary": "#5b2a86",
+    "accent": "#c9a227"
+  },
+  "cta_text": "Ask on WhatsApp"
+}

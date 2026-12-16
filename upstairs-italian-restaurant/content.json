@@ -1,0 +1,59 @@
+{
+  "business_name": "Upstairs Italian Restaurant",
+  "category_label": "Italian restaurant in Fort Cochin",
+  "tagline": "Wood-oven pizza and homely pasta in Fort Cochin",
+  "about": "Upstairs Italian Restaurant serves homely Italian food in Fort Cochin, close to Santa Cruz Basilica. Come for pizza, pasta and a relaxed evening.",
+  "services": [
+    {
+      "name": "Wood-oven pizza",
+      "description": "Pizzas baked in a wood oven."
+    },
+    {
+      "name": "Pasta and gnocchi",
+      "description": "Homely Italian pasta dishes."
+    },
+    {
+      "name": "Bruschetta and starters",
+      "description": "Light bites to begin your meal."
+    },
+    {
+      "name": "Desserts",
+      "description": "Including profiteroles."
+    },
+    {
+      "name": "Live music evenings",
+      "description": "Call to ask about music nights."
+    }
+  ],
+  "highlights": [
+    "Near Santa Cruz Basilica",
+    "Homely Italian menu",
+    "Wood-oven pizza",
+    "Live music"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Call or WhatsApp us to confirm."
+    },
+    {
+      "q": "Can I reserve a table?",
+      "a": "Call or WhatsApp us to reserve a table."
+    },
+    {
+      "q": "Where are you?",
+      "a": "In Fort Cochin, near Santa Cruz Basilica. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Call or WhatsApp for opening hours",
+  "address": "Fort Cochin, near Santa Cruz Basilica",
+  "phone": "+91 94961 86608",
+  "whatsapp": "919496186608",
+  "lat": 9.9654331,
+  "lon": 76.2435872,
+  "theme": {
+    "primary": "#8f1d1d",
+    "accent": "#d98a1b"
+  },
+  "cta_text": "Reserve on WhatsApp"
+}

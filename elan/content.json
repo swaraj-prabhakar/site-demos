@@ -1,0 +1,57 @@
+{
+  "business_name": "Elan",
+  "category_label": "Language school in Kochi",
+  "tagline": "Language learning classes in Kochi",
+  "about": "elan is a language school in Kochi. Call or message to ask about courses.",
+  "services": [
+    {
+      "name": "Language classes",
+      "description": "Ask which languages are offered."
+    },
+    {
+      "name": "Beginner courses",
+      "description": "For those starting out."
+    },
+    {
+      "name": "Spoken practice",
+      "description": "Conversation-focused sessions."
+    },
+    {
+      "name": "Batch timings",
+      "description": "Call to ask about batches."
+    },
+    {
+      "name": "Enquiries",
+      "description": "Call or WhatsApp for details."
+    }
+  ],
+  "highlights": [
+    "Local Kochi school",
+    "Call or WhatsApp to enquire"
+  ],
+  "faq": [
+    {
+      "q": "What are the class timings?",
+      "a": "Call or WhatsApp us to confirm."
+    },
+    {
+      "q": "How do I enrol?",
+      "a": "Call or WhatsApp us to enrol."
+    },
+    {
+      "q": "Where are you?",
+      "a": "Kochi. Call or WhatsApp for the location."
+    }
+  ],
+  "hours": "Call or WhatsApp to confirm hours",
+  "address": "Kochi",
+  "phone": "+91-9544407736",
+  "whatsapp": "919544407736",
+  "lat": 10.07098,
+  "lon": 76.2120147,
+  "theme": {
+    "primary": "#4338ca",
+    "accent": "#06b6d4"
+  },
+  "cta_text": "Enquire on WhatsApp"
+}

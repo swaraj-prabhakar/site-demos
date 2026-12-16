@@ -1,0 +1,58 @@
+{
+  "business_name": "Ancitha Furniture Works",
+  "category_label": "Carpenter in Kochi",
+  "tagline": "Made-to-order furniture and woodwork",
+  "about": "ancitha furniture works is a carpentry workshop in Kochi. Call or message to discuss furniture and woodwork for your home.",
+  "services": [
+    {
+      "name": "Custom furniture",
+      "description": "Made to your size and need."
+    },
+    {
+      "name": "Wardrobes and cupboards",
+      "description": "Ask about storage solutions."
+    },
+    {
+      "name": "Doors and windows",
+      "description": "Woodwork for your home."
+    },
+    {
+      "name": "Repairs",
+      "description": "Fixes for existing furniture."
+    },
+    {
+      "name": "Free enquiries",
+      "description": "Call or WhatsApp to discuss your project."
+    }
+  ],
+  "highlights": [
+    "Local Kochi workshop",
+    "Made-to-order work",
+    "Call or WhatsApp to enquire"
+  ],
+  "faq": [
+    {
+      "q": "What are your timings?",
+      "a": "Call or WhatsApp us to confirm."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Call or WhatsApp us with what you need."
+    },
+    {
+      "q": "Where are you?",
+      "a": "Kochi. Call or WhatsApp for the location."
+    }
+  ],
+  "hours": "Call or WhatsApp to confirm hours",
+  "address": "Kochi",
+  "phone": "+91-9633452708",
+  "whatsapp": "919633452708",
+  "lat": 10.0659355,
+  "lon": 76.2118063,
+  "theme": {
+    "primary": "#78350f",
+    "accent": "#d97706"
+  },
+  "cta_text": "Get a quote on WhatsApp"
+}

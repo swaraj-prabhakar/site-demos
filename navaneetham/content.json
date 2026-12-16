@@ -1,0 +1,57 @@
+{
+  "business_name": "Navaneetham",
+  "category_label": "Driving school in Kochi",
+  "tagline": "Friendly driving lessons in Kochi",
+  "about": "navaneetham is a driving school in Kochi. Call or message to ask about lessons and timings.",
+  "services": [
+    {
+      "name": "Car driving lessons",
+      "description": "Ask about learner courses."
+    },
+    {
+      "name": "Beginner training",
+      "description": "Lessons for first-time drivers."
+    },
+    {
+      "name": "Licence guidance",
+      "description": "Ask about the licence process."
+    },
+    {
+      "name": "Practice sessions",
+      "description": "Call to ask about extra practice."
+    },
+    {
+      "name": "Enquiries",
+      "description": "Call or WhatsApp for details."
+    }
+  ],
+  "highlights": [
+    "Local Kochi school",
+    "Call or WhatsApp to enquire"
+  ],
+  "faq": [
+    {
+      "q": "What are the class timings?",
+      "a": "Call or WhatsApp us to confirm."
+    },
+    {
+      "q": "How do I enrol?",
+      "a": "Call or WhatsApp us to enrol."
+    },
+    {
+      "q": "Where are you?",
+      "a": "Kochi. Call or WhatsApp for the location."
+    }
+  ],
+  "hours": "Call or WhatsApp to confirm hours",
+  "address": "Kochi",
+  "phone": "+91-9544616807",
+  "whatsapp": "919544616807",
+  "lat": 10.0690372,
+  "lon": 76.2123594,
+  "theme": {
+    "primary": "#b45309",
+    "accent": "#facc15"
+  },
+  "cta_text": "Enquire on WhatsApp"
+}

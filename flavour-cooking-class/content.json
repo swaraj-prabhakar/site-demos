@@ -1,0 +1,59 @@
+{
+  "business_name": "Flavour Cooking Class",
+  "category_label": "Cooking class in Fort Kochi",
+  "tagline": "Learn home-style Kerala cooking in Fort Kochi",
+  "about": "Flavour Cooking Class teaches hands-on cooking in Fort Kochi, near Quiros Street. Join a session to learn simple, flavourful dishes you can recreate at home.",
+  "services": [
+    {
+      "name": "Hands-on cooking classes",
+      "description": "Cook alongside the host and learn step by step."
+    },
+    {
+      "name": "Vegetarian curries",
+      "description": "Learn classic curries made with everyday ingredients."
+    },
+    {
+      "name": "Coconut rice and chapati",
+      "description": "Staples of a Kerala meal, made from scratch."
+    },
+    {
+      "name": "Optional non-vegetarian dish",
+      "description": "Ask about adding a meat dish to your class."
+    },
+    {
+      "name": "Group and family sessions",
+      "description": "Call to ask about group bookings."
+    }
+  ],
+  "highlights": [
+    "Fort Kochi location",
+    "Closed on Sundays",
+    "Vegetarian-friendly menu",
+    "Easy booking by WhatsApp"
+  ],
+  "faq": [
+    {
+      "q": "When are classes held?",
+      "a": "We are closed on Sundays. Call or WhatsApp us to confirm class timings."
+    },
+    {
+      "q": "How do I book?",
+      "a": "Message us on WhatsApp or call to reserve your spot."
+    },
+    {
+      "q": "Where are you?",
+      "a": "Near Quiros Street, Fort Nagar, Fort Kochi. Call or WhatsApp us for directions."
+    }
+  ],
+  "hours": "Closed on Sundays. Call or WhatsApp for class timings.",
+  "address": "Quiros Street, Fort Kochi",
+  "phone": "+91-9447608026",
+  "whatsapp": "919447608026",
+  "lat": 9.9652938,
+  "lon": 76.2416819,
+  "theme": {
+    "primary": "#c2570c",
+    "accent": "#e8a317"
+  },
+  "cta_text": "Book a class on WhatsApp"
+}

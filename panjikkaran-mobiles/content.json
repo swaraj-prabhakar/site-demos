@@ -1,0 +1,58 @@
+{
+  "business_name": "Panjikkaran mobiles",
+  "category_label": "Mobile shop in Kochi",
+  "tagline": "Your neighbourhood mobile shop in Kochi",
+  "about": "Panjikkaran mobiles is a mobile phone shop in Kochi, open early and late. Drop in or call for phones and accessories.",
+  "services": [
+    {
+      "name": "Mobile phones",
+      "description": "Ask about available phones."
+    },
+    {
+      "name": "Phone accessories",
+      "description": "Covers, chargers and more."
+    },
+    {
+      "name": "Enquiries by phone",
+      "description": "Call or WhatsApp to check availability."
+    },
+    {
+      "name": "Mobile recharge",
+      "description": "Ask us about recharge services."
+    },
+    {
+      "name": "Repair enquiries",
+      "description": "Ask if your phone can be looked at."
+    }
+  ],
+  "highlights": [
+    "Open from 6:30 am",
+    "Open Sunday morning",
+    "Kochi 682509"
+  ],
+  "faq": [
+    {
+      "q": "What are your timings?",
+      "a": "Mon-Sat 6:30 am - 9:00 pm, Sunday 6:30 am - 1:00 pm."
+    },
+    {
+      "q": "Can I check stock by WhatsApp?",
+      "a": "Yes, message us to ask. Call or WhatsApp us to confirm."
+    },
+    {
+      "q": "Where are you?",
+      "a": "Kochi, 682509. Call or WhatsApp for directions."
+    }
+  ],
+  "hours": "Mon-Sat 6:30 am - 9:00 pm; Sun 6:30 am - 1:00 pm",
+  "address": "Kochi 682509",
+  "phone": "+91-9846826666",
+  "whatsapp": "919846826666",
+  "lat": 10.0669942,
+  "lon": 76.2131672,
+  "theme": {
+    "primary": "#1d4ed8",
+    "accent": "#0ea5e9"
+  },
+  "cta_text": "Chat on WhatsApp"
+}

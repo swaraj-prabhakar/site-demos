@@ -1,0 +1,57 @@
+{
+  "business_name": "Kichoos",
+  "category_label": "Tailor in Kochi",
+  "tagline": "Tailoring made to fit, close to home",
+  "about": "Kichoos is a tailoring shop in Kochi. Call or message to talk about stitching and alterations.",
+  "services": [
+    {
+      "name": "Custom stitching",
+      "description": "Clothes stitched to your measurements."
+    },
+    {
+      "name": "Alterations",
+      "description": "Fit adjustments for existing clothes."
+    },
+    {
+      "name": "Blouse stitching",
+      "description": "Ask about designs and styles."
+    },
+    {
+      "name": "Kids' wear",
+      "description": "Call to ask about children's clothing."
+    },
+    {
+      "name": "Repairs",
+      "description": "Mending and small fixes."
+    }
+  ],
+  "highlights": [
+    "Open Monday to Saturday",
+    "Call or WhatsApp to enquire"
+  ],
+  "faq": [
+    {
+      "q": "What are your timings?",
+      "a": "We are open Monday to Saturday. Call or WhatsApp to confirm exact hours."
+    },
+    {
+      "q": "How do I place an order?",
+      "a": "Call or WhatsApp us, or visit the shop."
+    },
+    {
+      "q": "Where are you?",
+      "a": "Kochi. Call or WhatsApp for the location."
+    }
+  ],
+  "hours": "Mon-Sat. Call or WhatsApp to confirm hours",
+  "address": "Kochi",
+  "phone": "+91-9447640651",
+  "whatsapp": "919447640651",
+  "lat": 10.0753863,
+  "lon": 76.2114163,
+  "theme": {
+    "primary": "#9d174d",
+    "accent": "#f59e0b"
+  },
+  "cta_text": "Message on WhatsApp"
+}
