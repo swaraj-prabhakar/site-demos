@@ -1,0 +1,56 @@
+{
+  "business_name": "Temptations Fort Kochi",
+  "category_label": "Cake shop in Fort Kochi",
+  "tagline": "Custom cakes in Fort Kochi",
+  "about": "Temptations is a cake shop and bakery at Kunnumpuram Junction, Fort Kochi. Order custom cakes for your occasion.",
+  "services": [
+    {
+      "name": "Custom cakes",
+      "description": "Cakes made to your requested design."
+    },
+    {
+      "name": "Birthday cakes",
+      "description": "For birthdays and celebrations."
+    },
+    {
+      "name": "Bakery items",
+      "description": "Ask what is fresh today."
+    },
+    {
+      "name": "Takeout",
+      "description": "Pick up from the shop."
+    },
+    {
+      "name": "Delivery",
+      "description": "Delivery and same-day delivery are listed."
+    }
+  ],
+  "highlights": [
+    "Custom cakes to your design",
+    "Delivery, takeout and same-day delivery listed",
+    "Kunnumpuram Junction, Fort Kochi"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Call or WhatsApp us to confirm."
+    },
+    {
+      "q": "How do I order a custom cake?",
+      "a": "WhatsApp or call us with your design and date. Please order ahead where possible."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Kunnumpuram Junction, Fort Kochi. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Call or WhatsApp us to confirm opening hours",
+  "address": "Kunnumpuram Junction, Fort Kochi, Kochi 682001",
+  "phone": "+91 93873 07071",
+  "whatsapp": "919387307071",
+  "theme": {
+    "primary": "#8a4b2a",
+    "accent": "#e0a458"
+  },
+  "cta_text": "Order on WhatsApp"
+}

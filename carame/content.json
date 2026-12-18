@@ -1,0 +1,61 @@
+{
+  "business_name": "Carame",
+  "category_label": "Bakery in Kadavanthra",
+  "tagline": "Fresh bakes and Christmas treats in Kadavanthra",
+  "about": "Carame is a bakery in Kadavanthra making cakes, plum cakes, brownies and chocolates. Ask about Christmas gift hampers and baking classes.",
+  "services": [
+    {
+      "name": "Cakes",
+      "description": "Cakes for everyday and special occasions."
+    },
+    {
+      "name": "Plum cakes",
+      "description": "Seasonal favourites."
+    },
+    {
+      "name": "Chocolate brownies",
+      "description": "Freshly baked."
+    },
+    {
+      "name": "Chocolates",
+      "description": "Cakes and chocolates for gifting."
+    },
+    {
+      "name": "Christmas gift hampers",
+      "description": "Call to ask what is available."
+    },
+    {
+      "name": "Baking classes",
+      "description": "Ask about upcoming classes."
+    }
+  ],
+  "highlights": [
+    "Delivery and same-day delivery listed",
+    "Open 7 days",
+    "Christmas gift hampers",
+    "Baking classes"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Monday to Saturday 6:30AM to 6:30PM, Sunday 7AM to 6:30PM."
+    },
+    {
+      "q": "How do I place an order?",
+      "a": "Order on WhatsApp or call us. Delivery and same-day delivery are listed; confirm for your area."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Sakhav MP Kumaran Lane, KP Vallon Rd, Kadavanthra. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Mon-Sat 6:30AM - 6:30PM, Sun 7AM - 6:30PM",
+  "address": "Sakhav MP Kumaran Lane, KP Vallon Rd, Kadavanthra, Kochi 682020",
+  "phone": "+91 81118 88940",
+  "whatsapp": "918111888940",
+  "theme": {
+    "primary": "#8a4b2a",
+    "accent": "#e0a458"
+  },
+  "cta_text": "Order on WhatsApp"
+}

@@ -1,0 +1,56 @@
+{
+  "business_name": "Baketales by Fia",
+  "category_label": "Home bakery in Aluva",
+  "tagline": "Home-baked treats in Aluva",
+  "about": "Baketales by Fia is a home bakery in Aluva baking brownies, muffins, cookies and custom cakes. Order on WhatsApp.",
+  "services": [
+    {
+      "name": "Custom cakes",
+      "description": "Cakes made for your occasion."
+    },
+    {
+      "name": "Brownies",
+      "description": "Freshly baked."
+    },
+    {
+      "name": "Chocolate chip muffins",
+      "description": "Baked at home."
+    },
+    {
+      "name": "Gluten-free cookies",
+      "description": "Ask about availability."
+    },
+    {
+      "name": "Delivery",
+      "description": "Short-notice delivery is listed; confirm for your area."
+    }
+  ],
+  "highlights": [
+    "Home bakery",
+    "Open daily 9AM to 10PM",
+    "Short-notice delivery listed"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Open daily, 9AM to 10PM."
+    },
+    {
+      "q": "How do I order?",
+      "a": "WhatsApp or call us. Short-notice delivery is listed; confirm for your area."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Plot 88, GCDA Rd, Thottakkattukara, Aluva, Kochi 683108. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Daily 9AM - 10PM",
+  "address": "Plot 88, GCDA Rd, Thottakkattukara, Aluva, Kochi 683108",
+  "phone": "+91 98957 37358",
+  "whatsapp": "919895737358",
+  "theme": {
+    "primary": "#8a4b2a",
+    "accent": "#e0a458"
+  },
+  "cta_text": "Order on WhatsApp"
+}

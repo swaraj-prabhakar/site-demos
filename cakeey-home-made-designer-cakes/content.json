@@ -1,0 +1,52 @@
+{
+  "business_name": "Cakeey - Home made Designer Cakes",
+  "category_label": "Home bakery in Kakkanad",
+  "tagline": "Designer home-made cakes, made for your occasion",
+  "about": "Cakeey makes home-made designer cakes in Chittethukara, Kakkanad. Share your idea or theme and order on WhatsApp.",
+  "services": [
+    {
+      "name": "Custom designer cakes",
+      "description": "Cakes made to your design."
+    },
+    {
+      "name": "Themed cakes",
+      "description": "Themes for birthdays and celebrations."
+    },
+    {
+      "name": "Birthday cakes",
+      "description": "Home-made cakes for your day."
+    },
+    {
+      "name": "Special occasion cakes",
+      "description": "Anniversaries and other events."
+    }
+  ],
+  "highlights": [
+    "Home-made cakes",
+    "Custom and themed designs",
+    "Open Mon-Sat 9AM to 6PM"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Monday to Saturday 9AM to 6PM, closed Sunday."
+    },
+    {
+      "q": "How do I order a cake?",
+      "a": "WhatsApp or call us with your design idea and date. Order ahead where possible."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Anjikath Road, Chittethukara, Kakkanad, Kochi 682037. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Mon-Sat 9AM - 6PM, closed Sunday",
+  "address": "Anjikath Road, Chittethukara, Kakkanad, Kochi 682037",
+  "phone": "+91 94959 60896",
+  "whatsapp": "919495960896",
+  "theme": {
+    "primary": "#8a4b2a",
+    "accent": "#e0a458"
+  },
+  "cta_text": "Order on WhatsApp"
+}

@@ -1,0 +1,52 @@
+{
+  "business_name": "CP Tailors",
+  "category_label": "Tailor in Kalamassery",
+  "tagline": "Tailoring for Kalamassery, made to fit",
+  "about": "CP Tailors is a tailoring shop in South Kalamassery. Call or visit to talk about your stitching needs.",
+  "services": [
+    {
+      "name": "Custom stitching",
+      "description": "Clothes stitched to your measurements."
+    },
+    {
+      "name": "Alterations",
+      "description": "Fitting changes and adjustments."
+    },
+    {
+      "name": "Repairs",
+      "description": "Mending and finishing work."
+    },
+    {
+      "name": "Measurements and fittings",
+      "description": "Visit the shop to get measured."
+    }
+  ],
+  "highlights": [
+    "South Kalamassery",
+    "Open 9AM to 6PM",
+    "Closed on Wednesdays"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Open 9AM to 6PM and closed on Wednesdays."
+    },
+    {
+      "q": "How do I place a stitching order?",
+      "a": "Visit the shop or call or WhatsApp us to discuss your requirement."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "South Kalamassery, Kalamassery, Kochi 682039. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Open 9AM - 6PM, closed Wednesdays",
+  "address": "South Kalamassery, Kalamassery, Kochi 682039",
+  "phone": "+91 95628 95899",
+  "whatsapp": "919562895899",
+  "theme": {
+    "primary": "#3b3f7a",
+    "accent": "#c0507a"
+  },
+  "cta_text": "Chat on WhatsApp"
+}

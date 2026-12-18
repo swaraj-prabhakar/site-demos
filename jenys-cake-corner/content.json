@@ -1,0 +1,56 @@
+{
+  "business_name": "Jenys Cake Corner",
+  "category_label": "Cake shop in Kadavanthra",
+  "tagline": "Cakes for every occasion in Kadavanthra",
+  "about": "Jenys Cake Corner is a cake shop on Puthiya Road, Kadavanthra. Ask about personalised cakes and special-diet options.",
+  "services": [
+    {
+      "name": "Personalised cakes",
+      "description": "Cakes for special occasions."
+    },
+    {
+      "name": "Chocolate cakes",
+      "description": "Including gluten-free and sugar-free options; ask availability."
+    },
+    {
+      "name": "Brownies",
+      "description": "Ask about options."
+    },
+    {
+      "name": "Vegan options",
+      "description": "Call to ask what is available."
+    },
+    {
+      "name": "Christmas goodies",
+      "description": "Seasonal treats; ask what is on offer."
+    }
+  ],
+  "highlights": [
+    "Gluten-free and sugar-free options",
+    "Vegan options",
+    "Open Mon-Sat 8AM to 8PM"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Monday to Saturday 8AM to 8PM, closed Sunday."
+    },
+    {
+      "q": "How do I order a cake?",
+      "a": "WhatsApp or call us with your requirements and date."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Puthiya Rd, Kadavanthra, Kochi 682020. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Mon-Sat 8AM - 8PM, closed Sunday",
+  "address": "Puthiya Rd, Kadavanthra, Kochi 682020",
+  "phone": "+91 98950 83498",
+  "whatsapp": "919895083498",
+  "theme": {
+    "primary": "#8a4b2a",
+    "accent": "#e0a458"
+  },
+  "cta_text": "Order on WhatsApp"
+}

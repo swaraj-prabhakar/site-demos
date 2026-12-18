@@ -1,0 +1,52 @@
+{
+  "business_name": "KANTHA sew in style",
+  "category_label": "Boutique in Angamaly",
+  "tagline": "Stitching and design, made for you",
+  "about": "KANTHA sew in style is a boutique in Angamaly offering stitching and designing. Visit the store or ask about delivery.",
+  "services": [
+    {
+      "name": "Custom stitching",
+      "description": "Outfits stitched to your measurements."
+    },
+    {
+      "name": "Design consultation",
+      "description": "Discuss styles and designs for your outfit."
+    },
+    {
+      "name": "In-store shopping",
+      "description": "Browse in the boutique."
+    },
+    {
+      "name": "Home delivery",
+      "description": "Delivery is offered; ask for details."
+    }
+  ],
+  "highlights": [
+    "Stitching and designing",
+    "Home delivery and same-day delivery listed",
+    "Opposite Excise Office, Angamaly"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Call or WhatsApp us to confirm."
+    },
+    {
+      "q": "Do you deliver?",
+      "a": "Home delivery and same-day delivery are listed. Call or WhatsApp us to confirm for your area."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Angamaly-Manjapra Rd, opposite the Excise Office, Angamaly. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Call or WhatsApp us to confirm opening hours",
+  "address": "Angamaly-Manjapra Rd, opp. Excise Office, Angamaly, Ernakulam 683572",
+  "phone": "+91 95623 30050",
+  "whatsapp": "919562330050",
+  "theme": {
+    "primary": "#3b3f7a",
+    "accent": "#c0507a"
+  },
+  "cta_text": "Chat on WhatsApp"
+}

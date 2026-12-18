@@ -1,0 +1,52 @@
+{
+  "business_name": "Karthika Wellfit",
+  "category_label": "Tailor in Aluva",
+  "tagline": "Neat stitching, close to Aluva bus stand",
+  "about": "Karthika Wellfit is a tailoring shop in Aluva, opposite the private bus stand on Market Road. Drop in or call to discuss your stitching.",
+  "services": [
+    {
+      "name": "Custom stitching",
+      "description": "Clothes stitched to your measurements."
+    },
+    {
+      "name": "Alterations",
+      "description": "Fitting changes and adjustments."
+    },
+    {
+      "name": "Blouse stitching",
+      "description": "Stitching to your chosen design."
+    },
+    {
+      "name": "Repairs",
+      "description": "Mending and finishing work."
+    }
+  ],
+  "highlights": [
+    "Opposite Aluva private bus stand",
+    "Open 9AM to 5PM",
+    "Closed on Wednesdays"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Open 9AM to 5PM and closed on Wednesdays."
+    },
+    {
+      "q": "How do I place a stitching order?",
+      "a": "Visit the shop or call or WhatsApp us to discuss your requirement."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Mulavarickal Buildings, opposite the Private Bus Stand, Market Rd, Aluva. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Open 9AM - 5PM, closed Wednesdays",
+  "address": "Mulavarickal Buildings, opp. Private Bus Stand, Market Rd, Periyar Nagar, Aluva, Kochi 683101",
+  "phone": "+91 99951 93708",
+  "whatsapp": "919995193708",
+  "theme": {
+    "primary": "#3b3f7a",
+    "accent": "#c0507a"
+  },
+  "cta_text": "Chat on WhatsApp"
+}

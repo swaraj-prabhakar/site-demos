@@ -1,0 +1,54 @@
+{
+  "business_name": "Mary's Kitchen",
+  "category_label": "Restaurant in Fort Kochi",
+  "tagline": "Home-style meals in the heart of Fort Kochi",
+  "about": "Mary's Kitchen is a restaurant on KB Jacob Road in Fort Kochi. Call or WhatsApp to check today's menu and timings.",
+  "services": [
+    {
+      "name": "Lunch and dinner",
+      "description": "Freshly prepared meals for dining in."
+    },
+    {
+      "name": "Local favourites",
+      "description": "Kerala-style dishes; ask what is on today."
+    },
+    {
+      "name": "Snacks and drinks",
+      "description": "Something light between meals."
+    },
+    {
+      "name": "Group meals",
+      "description": "Call ahead if you are visiting with family or friends."
+    }
+  ],
+  "highlights": [
+    "Located in Fort Kochi",
+    "Listed open daily 10am to 10pm",
+    "Call or WhatsApp to ask about the menu"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Listed as open daily, 10am to 10pm. Call or WhatsApp to confirm today's timings."
+    },
+    {
+      "q": "Can I reserve a table?",
+      "a": "Call or WhatsApp us to confirm."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "957 KB Jacob Rd, Fort Cochin. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Daily 10am - 10pm (please call to confirm)",
+  "address": "957 KB Jacob Rd, Fort Cochin",
+  "phone": "+91 94460 14385",
+  "whatsapp": "919446014385",
+  "theme": {
+    "primary": "#9c3b2e",
+    "accent": "#e89a3c"
+  },
+  "cta_text": "Message us on WhatsApp",
+  "lat": 9.9644989,
+  "lon": 76.2431188
+}

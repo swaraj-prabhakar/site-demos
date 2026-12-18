@@ -1,0 +1,52 @@
+{
+  "business_name": "Insaf Textiles & Tailoring Shop",
+  "category_label": "Textiles and tailoring in Kakkanad",
+  "tagline": "Fabrics and stitching on Seaport-Airport Road",
+  "about": "Insaf Textiles & Tailoring Shop is on Seaport-Airport Road in Chittethukara, Kakkanad. Visit for textiles and tailoring in one place.",
+  "services": [
+    {
+      "name": "Textiles",
+      "description": "Fabrics available in the shop."
+    },
+    {
+      "name": "Custom stitching",
+      "description": "Clothes stitched to your measurements."
+    },
+    {
+      "name": "Alterations",
+      "description": "Fitting changes and adjustments."
+    },
+    {
+      "name": "Repairs",
+      "description": "Mending and finishing work."
+    }
+  ],
+  "highlights": [
+    "Seaport-Airport Road, Chittethukara",
+    "Open 9:30AM to 8PM",
+    "Closed on Wednesdays"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Open 9:30AM to 8PM and closed on Wednesdays."
+    },
+    {
+      "q": "How do I place a stitching order?",
+      "a": "Visit the shop or call or WhatsApp us to discuss your requirement."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Jama-ath Complex, Seaport Airport Road, Chittethukara, Kakkanad. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Open 9:30AM - 8PM, closed Wednesdays",
+  "address": "Jama-ath Complex, Seaport Airport Road, Chittethukara, Kakkanad, Kochi 682031",
+  "phone": "+91 98477 54502",
+  "whatsapp": "919847754502",
+  "theme": {
+    "primary": "#3b3f7a",
+    "accent": "#c0507a"
+  },
+  "cta_text": "Chat on WhatsApp"
+}
