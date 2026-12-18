@@ -1,0 +1,57 @@
+{
+ "business_name": "Sneha Flowers",
+ "category_label": "Florist in Fort Kochi",
+ "tagline": "Custom bouquets and flower decor in Fort Kochi",
+ "about": "Sneha Flowers is a florist opposite Thamaraparambu Park in Fort Kochi. We offer flowers and decorations, wholesale and retail.",
+ "services": [
+  {
+   "name": "Custom bouquets",
+   "description": "Made to your colour choices."
+  },
+  {
+   "name": "Wedding flowers",
+   "description": "Flowers and decor for weddings."
+  },
+  {
+   "name": "Flower decorations",
+   "description": "Decor for events and occasions."
+  },
+  {
+   "name": "Retail flowers",
+   "description": "Flowers for everyday needs."
+  },
+  {
+   "name": "Wholesale flowers",
+   "description": "Ask about bulk orders."
+  }
+ ],
+ "highlights": [
+  "Wholesale and retail",
+  "Customised bouquets",
+  "WhatsApp on the same number",
+  "Fort Kochi"
+ ],
+ "faq": [
+  {
+   "q": "What are your opening hours?",
+   "a": "Call or WhatsApp us to confirm our opening hours."
+  },
+  {
+   "q": "How can I place an order?",
+   "a": "Send us a WhatsApp message with what you need."
+  },
+  {
+   "q": "Where are you located?",
+   "a": "We are at Opp. Thamaraparambu Park, Thamaraparambu, Fort Kochi. Call or WhatsApp us to confirm parking and directions."
+  }
+ ],
+ "hours": "Call or WhatsApp to confirm timings",
+ "address": "Opp. Thamaraparambu Park, Thamaraparambu, Fort Kochi",
+ "phone": "+91 97466 19840",
+ "whatsapp": "919746619840",
+ "theme": {
+  "primary": "#2f7a4d",
+  "accent": "#e0709a"
+ },
+ "cta_text": "Order on WhatsApp"
+}

@@ -1,0 +1,52 @@
+{
+ "business_name": "Niram Studios",
+ "category_label": "Photo studio in Kakkanad",
+ "tagline": "Family photoshoots and studio photography in Kakkanad",
+ "about": "Niram Studios is a photo studio on Infopark Road, Echamuku, Kakkanad. Book a family photoshoot or ask about other photography.",
+ "services": [
+  {
+   "name": "Family photoshoots",
+   "description": "Studio sessions for families."
+  },
+  {
+   "name": "Portraits",
+   "description": "Portraits for individuals and couples."
+  },
+  {
+   "name": "Studio photography",
+   "description": "Shoots in a studio setting."
+  },
+  {
+   "name": "Photo enquiries",
+   "description": "Tell us what you need."
+  }
+ ],
+ "highlights": [
+  "Family photoshoots",
+  "Studio on Infopark Road",
+  "Open Monday to Saturday"
+ ],
+ "faq": [
+  {
+   "q": "What are your opening hours?",
+   "a": "We are open Monday to Saturday, 9am-8pm, and closed on Sunday."
+  },
+  {
+   "q": "How can I book a shoot?",
+   "a": "Call or WhatsApp us with your plan and preferred date."
+  },
+  {
+   "q": "Where are you located?",
+   "a": "We are at Infopark Road, near Civil Station, Echamuku, Kakkanad, Kochi. Call or WhatsApp us to confirm parking and directions."
+  }
+ ],
+ "hours": "Mon-Sat 9am-8pm, closed Sunday",
+ "address": "Infopark Road, near Civil Station, Echamuku, Kakkanad, Kochi",
+ "phone": "+91 94001 66166",
+ "whatsapp": "919400166166",
+ "theme": {
+  "primary": "#26324a",
+  "accent": "#d9822b"
+ },
+ "cta_text": "Book on WhatsApp"
+}

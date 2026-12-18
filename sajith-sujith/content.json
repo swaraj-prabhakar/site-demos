@@ -1,0 +1,52 @@
+{
+ "business_name": "Sajith & Sujith",
+ "category_label": "Hair and makeup lounge in Kaloor",
+ "tagline": "Hair and makeup styling in Kaloor, Kochi",
+ "about": "Sajith & Sujith is a hair and makeup style lounge at Kathrikadavu Junction, Kaloor. Visit for haircuts, colour treatments and makeup.",
+ "services": [
+  {
+   "name": "Haircuts",
+   "description": "Cuts and styling."
+  },
+  {
+   "name": "Hair colour",
+   "description": "Colour treatments."
+  },
+  {
+   "name": "Makeup",
+   "description": "Makeup for occasions and events."
+  },
+  {
+   "name": "Hair styling",
+   "description": "Styling for special days."
+  }
+ ],
+ "highlights": [
+  "Hair and makeup under one roof",
+  "Open 7 days",
+  "Kathrikadavu Junction, Kaloor"
+ ],
+ "faq": [
+  {
+   "q": "What are your opening hours?",
+   "a": "We are open Monday to Saturday, 9am-8pm, and Sunday, 9am-4pm."
+  },
+  {
+   "q": "How can I book an appointment?",
+   "a": "Send us a WhatsApp message or call to book a time."
+  },
+  {
+   "q": "Where are you located?",
+   "a": "We are at Little Flower Building, St. Francis Church Road, Kathrikadavu Junction, Kaloor, Kochi. Call or WhatsApp us to confirm parking and directions."
+  }
+ ],
+ "hours": "Mon-Sat 9am-8pm, Sun 9am-4pm",
+ "address": "Little Flower Building, St. Francis Church Road, Kathrikadavu Junction, Kaloor, Kochi",
+ "phone": "+91 99467 23616",
+ "whatsapp": "919946723616",
+ "theme": {
+  "primary": "#1f2937",
+  "accent": "#c0396b"
+ },
+ "cta_text": "Book on WhatsApp"
+}

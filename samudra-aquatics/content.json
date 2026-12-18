@@ -1,0 +1,57 @@
+{
+ "business_name": "Samudra Aquatics",
+ "category_label": "Aquarium store in Palarivattom",
+ "tagline": "Fish, aquariums and supplies in Palarivattom",
+ "about": "Samudra Aquatics is an aquarium and pet fish store near Kochappilly Road, Palarivattom. Find fish, equipment and food, with advice on setting up your tank.",
+ "services": [
+  {
+   "name": "Freshwater fish",
+   "description": "Fish for home aquariums."
+  },
+  {
+   "name": "Saltwater fish",
+   "description": "Marine fish for tanks."
+  },
+  {
+   "name": "Aquarium equipment",
+   "description": "Tanks and equipment for your setup."
+  },
+  {
+   "name": "Fish food",
+   "description": "Food for your fish."
+  },
+  {
+   "name": "Consulting and installation",
+   "description": "Help planning and setting up an aquarium."
+  }
+ ],
+ "highlights": [
+  "Same-day delivery",
+  "Freshwater and saltwater fish",
+  "Open 10am-9pm",
+  "Closed Tuesday"
+ ],
+ "faq": [
+  {
+   "q": "What are your opening hours?",
+   "a": "We are open 10am-9pm and closed on Tuesday."
+  },
+  {
+   "q": "How can I order or get delivery?",
+   "a": "Call or WhatsApp us to ask about same-day delivery to your area."
+  },
+  {
+   "q": "Where are you located?",
+   "a": "We are at Near Kochappilly Rd, Sonia Nagar, Palarivattom, Kochi. Call or WhatsApp us to confirm parking and directions."
+  }
+ ],
+ "hours": "Open 10am-9pm, closed Tuesday",
+ "address": "Near Kochappilly Rd, Sonia Nagar, Palarivattom, Kochi",
+ "phone": "+91 95443 39288",
+ "whatsapp": "919544339288",
+ "theme": {
+  "primary": "#0b6e99",
+  "accent": "#18b6b0"
+ },
+ "cta_text": "Ask on WhatsApp"
+}

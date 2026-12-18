@@ -1,0 +1,57 @@
+{
+ "business_name": "The Floor",
+ "category_label": "Dance and fitness studio in Kadavanthra",
+ "tagline": "Dance and fitness classes in Kadavanthra",
+ "about": "The Floor is a performing arts and fitness studio on Canal Road, Giri Nagar, Kadavanthra. It offers dance classes, including beginner salsa.",
+ "services": [
+  {
+   "name": "Dance classes",
+   "description": "Varied classes at the studio."
+  },
+  {
+   "name": "Salsa for beginners",
+   "description": "Beginner salsa classes."
+  },
+  {
+   "name": "Fitness classes",
+   "description": "Fitness sessions in the studio."
+  },
+  {
+   "name": "Performing arts",
+   "description": "Classes in the performing arts."
+  },
+  {
+   "name": "Class enquiries",
+   "description": "Ask for current batches and timings."
+  }
+ ],
+ "highlights": [
+  "Dance and fitness studio",
+  "Beginner salsa classes",
+  "Open 7 days",
+  "Near Radio Mango"
+ ],
+ "faq": [
+  {
+   "q": "What are your opening hours?",
+   "a": "We are open Monday to Friday, 6:25am-8pm, Saturday, 10am-8pm, and Sunday, 4-8pm."
+  },
+  {
+   "q": "How can I join a class?",
+   "a": "Call or WhatsApp us to ask about current classes and batches."
+  },
+  {
+   "q": "Where are you located?",
+   "a": "We are at A-114, Canal Road, Giri Nagar, Kadavanthra (near Radio Mango), Kochi. Call or WhatsApp us to confirm parking and directions."
+  }
+ ],
+ "hours": "Mon-Fri 6:25am-8pm, Sat 10am-8pm, Sun 4-8pm",
+ "address": "A-114, Canal Road, Giri Nagar, Kadavanthra (near Radio Mango), Kochi",
+ "phone": "+91 95620 36699",
+ "whatsapp": "919562036699",
+ "theme": {
+  "primary": "#5b21b6",
+  "accent": "#ec4899"
+ },
+ "cta_text": "Enquire on WhatsApp"
+}

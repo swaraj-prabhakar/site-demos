@@ -1,0 +1,57 @@
+{
+ "business_name": "Glow Family Beauty Salon",
+ "category_label": "Beauty salon in Fort Kochi",
+ "tagline": "Beauty care for the whole family, in Fort Kochi",
+ "about": "Glow Family Beauty Salon is a family beauty salon in Veli, Fort Kochi. Visit for haircuts, styling and bridal looks.",
+ "services": [
+  {
+   "name": "Haircuts",
+   "description": "Cuts for women, men and kids."
+  },
+  {
+   "name": "Hair styling",
+   "description": "Styling for everyday and special occasions."
+  },
+  {
+   "name": "Bridal makeup",
+   "description": "Makeovers for the big day."
+  },
+  {
+   "name": "Pre-bridal care",
+   "description": "Treatments to prepare before the wedding."
+  },
+  {
+   "name": "Family visits",
+   "description": "Bring the whole family in one trip."
+  }
+ ],
+ "highlights": [
+  "Family salon",
+  "Bridal and pre-bridal makeovers",
+  "Open Sunday to Friday",
+  "Veli, Fort Kochi"
+ ],
+ "faq": [
+  {
+   "q": "What are your opening hours?",
+   "a": "We are open Sunday to Friday, 9:30am-7pm, and closed on Saturday."
+  },
+  {
+   "q": "How can I book an appointment?",
+   "a": "Send us a WhatsApp message or call to book a time."
+  },
+  {
+   "q": "Where are you located?",
+   "a": "We are at 2nd Floor, Dei Gratia, Opp. Pallathu Raman Memorial Park, Veli, Fort Kochi. Call or WhatsApp us to confirm parking and directions."
+  }
+ ],
+ "hours": "Sun-Fri 9:30am-7pm, closed Saturday",
+ "address": "2nd Floor, Dei Gratia, Opp. Pallathu Raman Memorial Park, Veli, Fort Kochi",
+ "phone": "+91 96453 31555",
+ "whatsapp": "919645331555",
+ "theme": {
+  "primary": "#9d2a5b",
+  "accent": "#e07aa5"
+ },
+ "cta_text": "Book on WhatsApp"
+}

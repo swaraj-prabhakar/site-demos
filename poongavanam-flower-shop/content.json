@@ -1,0 +1,57 @@
+{
+ "business_name": "Poongavanam Flower Shop",
+ "category_label": "Florist in Kaloor",
+ "tagline": "Fresh flowers for every occasion, in Kaloor",
+ "about": "Poongavanam Flower Shop is a florist on Sastha Temple Road, Kaloor, Kochi. We arrange flowers for weddings, birthdays, events and funerals.",
+ "services": [
+  {
+   "name": "Wedding flowers",
+   "description": "Flowers for weddings."
+  },
+  {
+   "name": "Birthday flowers",
+   "description": "Bouquets and arrangements for birthdays."
+  },
+  {
+   "name": "Event flowers",
+   "description": "Flowers for events and functions."
+  },
+  {
+   "name": "Funeral flowers",
+   "description": "Respectful arrangements and tributes."
+  },
+  {
+   "name": "Custom arrangements",
+   "description": "Made to your needs and budget."
+  }
+ ],
+ "highlights": [
+  "Arrangements for different budgets",
+  "Weddings to funerals",
+  "Open 7 days",
+  "Kaloor, Kochi"
+ ],
+ "faq": [
+  {
+   "q": "What are your opening hours?",
+   "a": "We are open Monday to Saturday, 9am-8pm, and Sunday, 9am-5pm."
+  },
+  {
+   "q": "How can I place an order?",
+   "a": "Call or WhatsApp us with what you need and your budget."
+  },
+  {
+   "q": "Where are you located?",
+   "a": "We are at Sastha Temple Road, Kaloor, Kochi. Call or WhatsApp us to confirm parking and directions."
+  }
+ ],
+ "hours": "Mon-Sat 9am-8pm, Sun 9am-5pm",
+ "address": "Sastha Temple Road, Kaloor, Kochi",
+ "phone": "+91 93834 65399",
+ "whatsapp": "919383465399",
+ "theme": {
+  "primary": "#b02a52",
+  "accent": "#e8845c"
+ },
+ "cta_text": "Order on WhatsApp"
+}

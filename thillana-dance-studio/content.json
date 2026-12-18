@@ -1,0 +1,52 @@
+{
+ "business_name": "Thillana Dance Studio",
+ "category_label": "Dance studio in Vazhakkala",
+ "tagline": "Dance classes in Vazhakkala, Kochi",
+ "about": "Thillana Dance Studio is a dance school in Vazhakkala, Kochi. Get in touch to learn about classes and batches.",
+ "services": [
+  {
+   "name": "Dance classes",
+   "description": "Learn dance in a studio setting."
+  },
+  {
+   "name": "Beginner batches",
+   "description": "Ask us about starting from scratch."
+  },
+  {
+   "name": "Kids and adults",
+   "description": "Call to ask which batches suit your age."
+  },
+  {
+   "name": "Class enquiries",
+   "description": "Styles and batch timings on request."
+  }
+ ],
+ "highlights": [
+  "Open daily",
+  "Dance studio in Vazhakkala",
+  "Call or WhatsApp to enquire"
+ ],
+ "faq": [
+  {
+   "q": "What are your opening hours?",
+   "a": "We are open daily, 10am-7pm."
+  },
+  {
+   "q": "How can I join a class?",
+   "a": "Call or WhatsApp us to ask about styles, batches and joining."
+  },
+  {
+   "q": "Where are you located?",
+   "a": "We are at Vazhakkala, Kochi. Call or WhatsApp us to confirm parking and directions."
+  }
+ ],
+ "hours": "Open daily, 10am-7pm",
+ "address": "Vazhakkala, Kochi",
+ "phone": "+91 97442 08120",
+ "whatsapp": "919744208120",
+ "theme": {
+  "primary": "#6a2c91",
+  "accent": "#e0527a"
+ },
+ "cta_text": "Enquire on WhatsApp"
+}

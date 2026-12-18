@@ -1,0 +1,52 @@
+{
+ "business_name": "Laasyasree",
+ "category_label": "Dance school in Kakkanad",
+ "tagline": "Dance classes for kids and families in Kakkanad",
+ "about": "Laasyasree is a dance school near Pattupurakkavu Temple in Kakkanad, Kochi. Classes run in the evenings from Thursday to Sunday.",
+ "services": [
+  {
+   "name": "Dance classes",
+   "description": "Regular weekly classes."
+  },
+  {
+   "name": "Children's classes",
+   "description": "A good place for kids to start dancing."
+  },
+  {
+   "name": "Evening batches",
+   "description": "Classes held Thursday to Sunday evenings."
+  },
+  {
+   "name": "Class enquiries",
+   "description": "Ask us about styles and joining."
+  }
+ ],
+ "highlights": [
+  "Classes Thursday to Sunday",
+  "Good for kids",
+  "Near Pattupurakkavu Temple"
+ ],
+ "faq": [
+  {
+   "q": "What are your opening hours?",
+   "a": "Classes are held Thursday to Sunday, 5:00-6:30pm."
+  },
+  {
+   "q": "How can I join a class?",
+   "a": "Call or WhatsApp us to ask about styles, batches and joining."
+  },
+  {
+   "q": "Where are you located?",
+   "a": "We are at Near Pattupurakkavu Temple, Kusumagiri P.O, Kakkanad, Kochi. Call or WhatsApp us to confirm parking and directions."
+  }
+ ],
+ "hours": "Classes Thu-Sun, 5:00-6:30pm",
+ "address": "Near Pattupurakkavu Temple, Kusumagiri P.O, Kakkanad, Kochi",
+ "phone": "+91 97476 74306",
+ "whatsapp": "919747674306",
+ "theme": {
+  "primary": "#b4234f",
+  "accent": "#f0a030"
+ },
+ "cta_text": "Enquire on WhatsApp"
+}

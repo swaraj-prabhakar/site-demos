@@ -1,0 +1,57 @@
+{
+ "business_name": "Conqueror Fitness Center",
+ "category_label": "Gym in Palarivattom",
+ "tagline": "Train in a spacious, clean gym in Palarivattom",
+ "about": "Conqueror Fitness Center is a gym on Kalavath Road, Palarivattom, Kochi. It has a spacious floor, equipment and classes for different fitness levels.",
+ "services": [
+  {
+   "name": "Gym floor",
+   "description": "Spacious, clean training area."
+  },
+  {
+   "name": "Strength equipment",
+   "description": "Equipment for weights and workouts."
+  },
+  {
+   "name": "Group classes",
+   "description": "Classes for different fitness levels."
+  },
+  {
+   "name": "Trainer guidance",
+   "description": "Ask us about training support."
+  },
+  {
+   "name": "Membership enquiries",
+   "description": "Call to ask about joining."
+  }
+ ],
+ "highlights": [
+  "Classes for different fitness levels",
+  "Spacious floor",
+  "Morning and evening sessions",
+  "Closed Sunday"
+ ],
+ "faq": [
+  {
+   "q": "What are your opening hours?",
+   "a": "We are open Monday to Saturday, 5-9am and 5-9:30pm, and closed on Sunday."
+  },
+  {
+   "q": "How can I join?",
+   "a": "Call or WhatsApp us to ask about membership and classes."
+  },
+  {
+   "q": "Where are you located?",
+   "a": "We are at Kalavath Road, Kesaveeyam, Palarivattom, Kochi. Call or WhatsApp us to confirm parking and directions."
+  }
+ ],
+ "hours": "Mon-Sat 5-9am and 5-9:30pm, closed Sunday",
+ "address": "Kalavath Road, Kesaveeyam, Palarivattom, Kochi",
+ "phone": "+91 90724 65656",
+ "whatsapp": "919072465656",
+ "theme": {
+  "primary": "#111827",
+  "accent": "#e5492b"
+ },
+ "cta_text": "Join on WhatsApp"
+}
