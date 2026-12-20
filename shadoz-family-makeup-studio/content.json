@@ -1,0 +1,56 @@
+{
+  "business_name": "Shadoz Family Makeup Studio",
+  "category_label": "Family salon & makeup studio in Vyttila",
+  "tagline": "Makeup, facials and care for the whole family",
+  "about": "Shadoz Family Makeup Studio in Janatha, Vyttila is a family beauty salon offering makeup, facials and relaxing treatments. Open every day, with friendly staff and affordable rates.",
+  "services": [
+    {
+      "name": "Makeup",
+      "description": "Makeup for functions, parties and family events."
+    },
+    {
+      "name": "Pre-wedding facials",
+      "description": "Facials to prepare your skin before the big day."
+    },
+    {
+      "name": "Facials and skin care",
+      "description": "Regular facials and skin care treatments."
+    },
+    {
+      "name": "Massage",
+      "description": "Relaxing massage treatments."
+    },
+    {
+      "name": "Hair and beauty services",
+      "description": "Everyday salon services for the family."
+    }
+  ],
+  "highlights": [
+    "Open 7 days, 10am-8pm",
+    "Family salon",
+    "Ambelipadam Road, Janatha"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Every day, 10am to 8pm."
+    },
+    {
+      "q": "Do I need an appointment?",
+      "a": "Booking ahead saves you waiting, especially for makeup. Call or WhatsApp us to book a slot."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "53/43-B1, Ambelipadam Road, Janatha, Vyttila. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Mon-Sun 10am-8pm",
+  "address": "53/43-B1, Ambelipadam Road, Janatha, Vyttila, Kochi 682019",
+  "phone": "+91 73565 60235",
+  "whatsapp": "917356560235",
+  "theme": {
+    "primary": "#5b3a6e",
+    "accent": "#e08aa6"
+  },
+  "cta_text": "Book on WhatsApp"
+}

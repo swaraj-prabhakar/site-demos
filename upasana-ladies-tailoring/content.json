@@ -1,0 +1,52 @@
+{
+  "business_name": "Upasana Ladies Tailoring",
+  "category_label": "Ladies tailoring in Thevara, Kochi",
+  "tagline": "Neat blouses and dresses, delivered on time",
+  "about": "Upasana Ladies Tailoring in Thevara stitches saree blouses, silk blouses and dresses with a neat, comfortable fit. Express delivery is available for silk blouses.",
+  "services": [
+    {
+      "name": "Saree blouse stitching",
+      "description": "Blouses stitched to your measurements."
+    },
+    {
+      "name": "Silk blouse stitching",
+      "description": "Silk blouses, with express delivery available."
+    },
+    {
+      "name": "Dress stitching",
+      "description": "Churidars and dresses stitched for you."
+    },
+    {
+      "name": "Appointments",
+      "description": "Book a time for measurements or fittings."
+    }
+  ],
+  "highlights": [
+    "Express delivery for silk blouses",
+    "Near Thevara Junction",
+    "Closed on Wednesdays"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Monday, Tuesday and Thursday to Sunday, 11am to 7pm. Closed on Wednesdays."
+    },
+    {
+      "q": "How quickly can you stitch a blouse?",
+      "a": "Express delivery is available for silk blouses. Call or WhatsApp us with your date."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Near the railway line, Nobert Pavana Road, Thevara Junction. Call or WhatsApp us for directions."
+    }
+  ],
+  "hours": "Mon, Tue, Thu-Sun 11am-7pm (closed Wednesday)",
+  "address": "Near Railway Line, Nobert Pavana Road, Thevara Junction, Thevara, Kochi 682013",
+  "phone": "+91 82818 80186",
+  "whatsapp": "918281880186",
+  "theme": {
+    "primary": "#8a3b5c",
+    "accent": "#e6a157"
+  },
+  "cta_text": "Book on WhatsApp"
+}

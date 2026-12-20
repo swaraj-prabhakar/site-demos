@@ -1,0 +1,57 @@
+{
+  "business_name": "NehaRosella Boutique",
+  "category_label": "Boutique in Edappally, Kochi",
+  "tagline": "Bridal gowns, party wear and custom designs",
+  "about": "NehaRosella Boutique in Edappally designs and stitches bridal gowns, bridesmaid outfits and party wear. Bring your idea and we'll make it in your size, for adults and kids.",
+  "services": [
+    {
+      "name": "Bridal gowns",
+      "description": "Wedding gowns designed and stitched for you."
+    },
+    {
+      "name": "Bridesmaid outfits",
+      "description": "Matching outfits for the bridal party."
+    },
+    {
+      "name": "Party wear",
+      "description": "Lehengas, sarees and party outfits."
+    },
+    {
+      "name": "Custom designs",
+      "description": "Your own design, stitched to your measurements."
+    },
+    {
+      "name": "Kids' dresses",
+      "description": "Party and occasion dresses for children."
+    }
+  ],
+  "highlights": [
+    "Bridal and party wear",
+    "Custom designs",
+    "Near St. George Forane Church",
+    "Closed on Wednesdays"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Monday, Tuesday and Thursday to Sunday, 10am to 8pm. Closed on Wednesdays."
+    },
+    {
+      "q": "How do I place an order?",
+      "a": "Send us your design idea or photo on WhatsApp, or visit for measurements. Call or WhatsApp us to confirm."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Near St. George Forane Church, Edappally, Kochi. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Mon, Tue, Thu-Sun 10am-8pm (closed Wednesday)",
+  "address": "Near St. George Forane Church, Edappally, Kochi 682024",
+  "phone": "+91 90723 46570",
+  "whatsapp": "919072346570",
+  "theme": {
+    "primary": "#7a2e3a",
+    "accent": "#d98e73"
+  },
+  "cta_text": "Chat on WhatsApp"
+}

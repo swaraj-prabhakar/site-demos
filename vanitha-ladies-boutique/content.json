@@ -1,0 +1,48 @@
+{
+  "business_name": "Vanitha Ladies Boutique",
+  "category_label": "Ladies boutique in Palluruthy, Kochi",
+  "tagline": "Ladies and kids wear, with tailoring",
+  "about": "Vanitha Ladies Boutique at MarunnuKada, Palluruthy has clothing for women and kids, with tailoring to get the fit right. Open every day until 10pm.",
+  "services": [
+    {
+      "name": "Ladies wear",
+      "description": "Clothing for women to browse in store."
+    },
+    {
+      "name": "Kids wear",
+      "description": "Clothing for children."
+    },
+    {
+      "name": "Tailoring",
+      "description": "Stitching and alterations. Ask for details."
+    }
+  ],
+  "highlights": [
+    "Open 7 days, 10am-10pm",
+    "At MarunnuKada bus stop",
+    "Ladies and kids"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Every day, 10am to 10pm."
+    },
+    {
+      "q": "Do you take stitching orders?",
+      "a": "Yes, tailoring is available. Call or WhatsApp us to confirm timelines."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "MarunnuKada bus stop, Aroor - Thoppumpady Road, Palluruthy. Call or WhatsApp us for directions."
+    }
+  ],
+  "hours": "Mon-Sun 10am-10pm",
+  "address": "MarunnuKada Bus Stop, Aroor - Thoppumpady Rd, Palluruthy, Kochi 682006",
+  "phone": "+91 98466 00449",
+  "whatsapp": "919846600449",
+  "theme": {
+    "primary": "#a03a5a",
+    "accent": "#f0b35e"
+  },
+  "cta_text": "Chat on WhatsApp"
+}

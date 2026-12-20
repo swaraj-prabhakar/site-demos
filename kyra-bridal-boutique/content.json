@@ -1,0 +1,61 @@
+{
+  "business_name": "Kyra Bridal Boutique",
+  "category_label": "Bridal boutique in Kaloor, Kochi",
+  "tagline": "Wedding gowns designed and stitched for you",
+  "about": "Kyra Bridal Boutique is a women-led bridal boutique in Kathrikadavu, Kaloor, designing and stitching wedding gowns and ladies' wear. Gowns are also available on rent for your big day.",
+  "services": [
+    {
+      "name": "Wedding gown stitching",
+      "description": "Custom wedding gowns designed and stitched to your measurements."
+    },
+    {
+      "name": "Wedding gown rental",
+      "description": "Rent a gown for your wedding or engagement. Ask what's available."
+    },
+    {
+      "name": "Engagement and party wear",
+      "description": "Outfits for engagements, receptions and parties."
+    },
+    {
+      "name": "Blouse stitching",
+      "description": "Bridal and party blouses stitched to fit."
+    },
+    {
+      "name": "Embroidery work",
+      "description": "Embroidery and detailing for bridal outfits."
+    },
+    {
+      "name": "Design consultation",
+      "description": "Talk through your ideas and choose your design."
+    }
+  ],
+  "highlights": [
+    "Women-led boutique",
+    "Gowns to stitch or rent",
+    "Closed on Wednesdays",
+    "Near Salafi Masjid, Kathrikadavu"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Monday, Tuesday and Thursday to Sunday, 10am to 7pm. Closed on Wednesdays."
+    },
+    {
+      "q": "How early should I order my wedding gown?",
+      "a": "Custom gowns take time to design and stitch. Call or WhatsApp us with your wedding date and we'll tell you the timeline."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Royal Palms, Marvel Avenue, Thammanam - Pullepady Road, near Salafi Masjid, Kathrikadavu, Kaloor. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Mon, Tue, Thu-Sun 10am-7pm (closed Wednesday)",
+  "address": "64/5336, Royal Palms, Marvel Avenue, Thammanam - Pullepady Rd, Kathrikadavu, Kaloor, Kochi 682017",
+  "phone": "+91 98474 99666",
+  "whatsapp": "919847499666",
+  "theme": {
+    "primary": "#6b2d4f",
+    "accent": "#c98b9f"
+  },
+  "cta_text": "Enquire on WhatsApp"
+}

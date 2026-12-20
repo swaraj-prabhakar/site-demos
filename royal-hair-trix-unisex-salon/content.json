@@ -1,0 +1,57 @@
+{
+  "business_name": "Royal Hair Trix Professional Unisex Salon",
+  "category_label": "Unisex salon in Thrikkakara, Kochi",
+  "tagline": "Hair, colour and care for men, women and kids",
+  "about": "Royal Hair Trix is an air-conditioned unisex salon at Vallathol Junction, Thrikkakara, offering haircuts for men, women and children, hair colour, hair spa and facials. Parking is available for cars and two-wheelers.",
+  "services": [
+    {
+      "name": "Haircuts",
+      "description": "Cuts for men, women and children."
+    },
+    {
+      "name": "Hair colour",
+      "description": "Colour and touch-ups."
+    },
+    {
+      "name": "Hair spa",
+      "description": "Including dandruff spa treatment."
+    },
+    {
+      "name": "Facials",
+      "description": "Facials and face care."
+    },
+    {
+      "name": "Hair care",
+      "description": "Treatments to keep your hair healthy."
+    }
+  ],
+  "highlights": [
+    "Open 7 days, 10am-9pm",
+    "Air-conditioned",
+    "Parking for cars and bikes",
+    "Vallathol Junction, Seaport-Airport Road"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Every day, 10am to 9pm."
+    },
+    {
+      "q": "Is there parking?",
+      "a": "Yes, there is parking for a few cars and two-wheelers."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Seaport-Airport Road, Vallathol Junction, Vidya Nagar Colony, Thrikkakara. Call or WhatsApp us for directions."
+    }
+  ],
+  "hours": "Mon-Sun 10am-9pm",
+  "address": "Seaport - Airport Rd, Vallathol Junction, Vidya Nagar Colony, Thrikkakara, Kochi 682021",
+  "phone": "+91 95261 55999",
+  "whatsapp": "919526155999",
+  "theme": {
+    "primary": "#3a2f6b",
+    "accent": "#d4a843"
+  },
+  "cta_text": "Book on WhatsApp"
+}

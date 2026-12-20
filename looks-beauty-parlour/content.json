@@ -1,0 +1,48 @@
+{
+  "business_name": "Looks Beauty Parlour",
+  "category_label": "Men's parlour in Kathrikadavu, Kaloor",
+  "tagline": "Sharp haircuts and beard styling, 7 days",
+  "about": "Looks Beauty Parlour at Mother Square, Kathrikadavu is a men's grooming parlour for haircuts and beard dressing, using branded products at fair prices. Open every day, 9am to 9pm.",
+  "services": [
+    {
+      "name": "Haircuts",
+      "description": "Classic and modern cuts."
+    },
+    {
+      "name": "Beard dressing",
+      "description": "Beard trims, shaping and styling."
+    },
+    {
+      "name": "Grooming",
+      "description": "Everyday grooming services. Ask what's available."
+    }
+  ],
+  "highlights": [
+    "Open 7 days, 9am-9pm",
+    "Branded products",
+    "1st floor, Mother Square, Kathrikadavu"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Every day, 9am to 9pm."
+    },
+    {
+      "q": "Do I need an appointment?",
+      "a": "Walk in, or WhatsApp us first to check the wait time."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "1st floor, Mother Square, Thammanam-Pulleppady Road Junction, Kathrikadavu, Kaloor. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Mon-Sun 9am-9pm",
+  "address": "1st Floor, Mother Square, Thammanam-Pulleppady Rd Jn, Kathrikadavu, Kaloor, Kochi 682017",
+  "phone": "+91 85907 77377",
+  "whatsapp": "918590777377",
+  "theme": {
+    "primary": "#1f2a3a",
+    "accent": "#c79a4b"
+  },
+  "cta_text": "WhatsApp us"
+}

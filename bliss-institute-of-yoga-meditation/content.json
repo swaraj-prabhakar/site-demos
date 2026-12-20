@@ -1,0 +1,52 @@
+{
+  "business_name": "Bliss Institute of Yoga & Meditation",
+  "category_label": "Yoga centre in Kacheripady, Ernakulam",
+  "tagline": "Traditional yoga and meditation since 2008",
+  "about": "Bliss Institute of Yoga & Meditation is a traditional Indian centre for yoga therapy and spiritual practice in Kacheripady, Ernakulam. It began in 2008 as a non-profit yoga studio and now offers classes and personal care.",
+  "services": [
+    {
+      "name": "Yoga classes",
+      "description": "Traditional yoga practice for body and mind."
+    },
+    {
+      "name": "Meditation",
+      "description": "Guided meditation and breathing practice."
+    },
+    {
+      "name": "Yoga therapy",
+      "description": "Yoga for healing mind and body."
+    },
+    {
+      "name": "Personal sessions",
+      "description": "One-to-one guidance and care. Ask for details."
+    }
+  ],
+  "highlights": [
+    "Since 2008",
+    "Early morning classes from 5:30am",
+    "Kombara, Market Road, Kacheripady"
+  ],
+  "faq": [
+    {
+      "q": "What are your timings?",
+      "a": "We open early, from 5:30am. Call or WhatsApp us for the class schedule."
+    },
+    {
+      "q": "Can beginners join?",
+      "a": "Call or WhatsApp us to confirm. We'll suggest the right class for you."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Kombara, Market Road, Kacheripady, Ernakulam. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "From 5:30am (Mon 5:30am-8pm). Call or WhatsApp to confirm",
+  "address": "Kombara, Market Road, Kacheripady, Kochi 682018",
+  "phone": "+91 94952 63602",
+  "whatsapp": "919495263602",
+  "theme": {
+    "primary": "#2c6e63",
+    "accent": "#e2a84b"
+  },
+  "cta_text": "Ask about classes"
+}

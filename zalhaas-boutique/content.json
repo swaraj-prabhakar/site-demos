@@ -1,0 +1,57 @@
+{
+  "business_name": "Zalhaas Boutique",
+  "category_label": "Boutique in Panampilly Nagar, Kochi",
+  "tagline": "Handwork, hand-dyed fabrics and tailoring",
+  "about": "Zalhaas Boutique in Panampilly Nagar offers floral handwork, embroidery and hand-dyed, hand-printed garments, with tailoring to finish your outfit. New designs come in regularly, and you can order online with delivery.",
+  "services": [
+    {
+      "name": "Floral handwork and embroidery",
+      "description": "Hand-finished embroidery and floral work on outfits."
+    },
+    {
+      "name": "Hand-dyed and hand-printed wear",
+      "description": "Garments with hand-dyed and hand-printed fabrics."
+    },
+    {
+      "name": "Salwar materials",
+      "description": "Salwar kameez materials to choose from."
+    },
+    {
+      "name": "Tailoring",
+      "description": "Stitching to your measurements, delivered on time."
+    },
+    {
+      "name": "Online orders",
+      "description": "Order online and get it delivered."
+    }
+  ],
+  "highlights": [
+    "New designs added regularly",
+    "Online orders with delivery",
+    "Vantage Building, 4th Cross Road",
+    "Closed on Wednesdays"
+  ],
+  "faq": [
+    {
+      "q": "What are your opening hours?",
+      "a": "Monday, Tuesday and Thursday to Sunday, 10:30am to 7:30pm. Closed on Wednesdays."
+    },
+    {
+      "q": "Can I order online?",
+      "a": "Yes, online orders with delivery are available. Send us a WhatsApp message to see the latest designs."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "Vantage Building, 4th Cross Road, Panampilly Nagar, Kochi. Call or WhatsApp us for directions and parking."
+    }
+  ],
+  "hours": "Mon, Tue, Thu-Sun 10:30am-7:30pm (closed Wednesday)",
+  "address": "Vantage Building, 4th Cross Rd, Panampilly Nagar, Kochi 682036",
+  "phone": "+91 94463 71666",
+  "whatsapp": "919446371666",
+  "theme": {
+    "primary": "#2f5d50",
+    "accent": "#d4a24c"
+  },
+  "cta_text": "See designs on WhatsApp"
+}
